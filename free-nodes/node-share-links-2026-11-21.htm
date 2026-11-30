@@ -277,27 +277,18 @@ sudo apt upgrade
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-11-20-today-clash-node.htm">「11月20日」最高速度19.2M/S，2026年Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点每天更新免费机场订阅链接</a></p>
+        <p>下一个：<a href="/free-nodes/2026-11-22-clash-v2ray-ss-ssr.htm">「11月22日」最高速度18.8M/S，2026年Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Singbox节点每天更新免费机场订阅链接</a></p>
     </div>
 <h4>FAQ</h4>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 支持手动和二维码导入节点吗？</h5></div>
+    <div class="panel-body">
+        支持。用户可以手动添加节点信息，或者通过扫描节点二维码导入节点。虽然不支持自动订阅更新，但足够满足轻量用户对节点管理和分流的需求。<hr />    </div>
+</div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 如何手动设置某应用直连？</h5></div>
     <div class="panel-body">
         在 Clash 的规则文件中添加 PROCESS-NAME 规则，如 `PROCESS-NAME,chrome.exe,DIRECT`。保存并重启后，该应用的流量将绕过代理直连。适用于游戏或内网程序等特殊场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Quantumult X 可以用脚本自动切换节点吗？</h5></div>
-    <div class="panel-body">
-        可以。Quantumult X 支持通过脚本逻辑判断网络延迟或连接失败情况，并自动切换节点。用户可以编写自定义 JS 规则，从而实现智能代理与按需分流，适合高级用户使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 的节点自动测速功能如何配置？</h5></div>
-    <div class="panel-body">
-        Matsuri 可以设置测速周期和节点列表，程序会自动测试延迟和速度并排序。用户可根据测试结果选择最佳节点，提高网络访问速度和使用体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>如何更新 Clash 的订阅节点？</h5></div>
-    <div class="panel-body">
-        在 Clash 中更新订阅节点，只需在配置页面中点击“Update”或“Refresh”按钮即可。系统会重新下载订阅链接中的内容，自动替换旧节点。这样能确保用户随时获取最新可用节点，避免连接失败或延迟过高。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS + XTLS 的传输效率比 Trojan 高吗？</h5></div>
@@ -305,19 +296,19 @@ sudo apt upgrade
         在高延迟环境下，VLESS + XTLS 的性能通常比 Trojan 高。XTLS 去掉了冗余加密开销，降低 CPU 占用，提高多连接场景下的吞吐率，尤其在服务器高负载情况下表现更佳。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Matsuri 的节点自动测速功能如何配置？</h5></div>
+    <div class="panel-body">
+        Matsuri 可以设置测速周期和节点列表，程序会自动测试延迟和速度并排序。用户可根据测试结果选择最佳节点，提高网络访问速度和使用体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的混淆参数如何选择才能兼顾速度与隐蔽性？</h5></div>
     <div class="panel-body">
         混淆参数建议根据网络环境选择，一般 http_simple 兼容性最好，tls1.2_ticket_auth 隐蔽性更强。若节点在国内访问，选择简单混淆可提升速度，若跨境访问频繁则推荐 TLS 混淆提高安全性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 支持手动和二维码导入节点吗？</h5></div>
+    <div class="panel-heading"><h5>Hiddify Next 如何为不同用户设置流量限制？</h5></div>
     <div class="panel-body">
-        支持。用户可以手动添加节点信息，或者通过扫描节点二维码导入节点。虽然不支持自动订阅更新，但足够满足轻量用户对节点管理和分流的需求。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 是否兼容 Clash 配置文件？</h5></div>
-    <div class="panel-body">
-        部分兼容。Sing-box 支持从 Clash 订阅转换工具导入节点，但配置语法略有不同。建议使用第三方订阅转换器，如 sub-converter，将 Clash 格式转换为 Sing-box JSON 格式使用。<hr />    </div>
+        管理员可为每个用户设置独立带宽限制和流量配额。超过限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提升整体网络效率和公平性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 的 MITM 功能如何使用？</h5></div>
@@ -325,9 +316,19 @@ sudo apt upgrade
         QuantumultX 的 MITM（中间人）功能可拦截 HTTPS 流量，用于修改或分析请求与响应。开启时需安装客户端生成的根证书，确保能正确解析加密数据。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 如何为不同用户设置流量限制？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 是否兼容 Clash 配置文件？</h5></div>
     <div class="panel-body">
-        管理员可为每个用户设置独立带宽限制和流量配额。超过限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提升整体网络效率和公平性。    </div>
+        部分兼容。Sing-box 支持从 Clash 订阅转换工具导入节点，但配置语法略有不同。建议使用第三方订阅转换器，如 sub-converter，将 Clash 格式转换为 Sing-box JSON 格式使用。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Quantumult X 可以用脚本自动切换节点吗？</h5></div>
+    <div class="panel-body">
+        可以。Quantumult X 支持通过脚本逻辑判断网络延迟或连接失败情况，并自动切换节点。用户可以编写自定义 JS 规则，从而实现智能代理与按需分流，适合高级用户使用。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>如何更新 Clash 的订阅节点？</h5></div>
+    <div class="panel-body">
+        在 Clash 中更新订阅节点，只需在配置页面中点击“Update”或“Refresh”按钮即可。系统会重新下载订阅链接中的内容，自动替换旧节点。这样能确保用户随时获取最新可用节点，避免连接失败或延迟过高。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -375,16 +376,16 @@ sudo apt upgrade
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-node-share.htm" title="「10月10日」最高速度20.2M/S，2025年Clash节点/Trojan节点/Singbox节点/V2ray节点/SSR节点/Shadowrocket节点每天更新免费机场订阅链接">「10月10日」最高速度20.2M/S，2025年Clash节点/Trojan节点/Singbox节点/V2ray节点/SSR节点/Shadowrocket节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-19.htm" title="「11月19日」最高速度20.3M/S，2026年Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/Clash节点/V2ray节点每天更新免费机场订阅链接">「11月19日」最高速度20.3M/S，2026年Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/Clash节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-today-clash-node.htm" title="「11月20日」最高速度19.2M/S，2026年Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点每天更新免费机场订阅链接">「11月20日」最高速度19.2M/S，2026年Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-clash-v2ray-ss-ssr.htm" title="「11月12日」最高速度18.7M/S，2026年Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点每天更新免费机场订阅链接">「11月12日」最高速度18.7M/S，2026年Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-10-node-share.htm" title="「11月10日」最高速度19M/S，2026年Shadowrocket节点/Clash节点/V2ray节点/SSR节点/Trojan节点/Singbox节点每天更新免费机场订阅链接">「11月10日」最高速度19M/S，2026年Shadowrocket节点/Clash节点/V2ray节点/SSR节点/Trojan节点/Singbox节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-21.htm" title="「11月21日」最高速度20.8M/S，2026年Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点/V2ray节点每天更新免费机场订阅链接">「11月21日」最高速度20.8M/S，2026年Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-29.htm" title="「10月29日」最高速度21.5M/S，2025年SSR节点/Singbox节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点每天更新免费机场订阅链接">「10月29日」最高速度21.5M/S，2025年SSR节点/Singbox节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-27.htm" title="「10月27日」最高速度19.3M/S，2025年Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点每天更新免费机场订阅链接">「10月27日」最高速度19.3M/S，2025年Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-clash-node.htm" title="「10月26日」最高速度18.4M/S，2025年Trojan节点/SSR节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅链接">「10月26日」最高速度18.4M/S，2025年Trojan节点/SSR节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-22-clash-node-daily-updates.htm" title="「10月22日」最高速度18.9M/S，2025年Clash节点/SSR节点/V2ray节点/Singbox节点/Trojan节点/Shadowrocket节点每天更新免费机场订阅链接">「10月22日」最高速度18.9M/S，2025年Clash节点/SSR节点/V2ray节点/Singbox节点/Trojan节点/Shadowrocket节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-20-free-v2ray.htm" title="「10月20日」最高速度22.2M/S，2025年Shadowrocket节点/Clash节点/SSR节点/Singbox节点/Trojan节点/V2ray节点每天更新免费机场订阅链接">「10月20日」最高速度22.2M/S，2025年Shadowrocket节点/Clash节点/SSR节点/Singbox节点/Trojan节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-free-ssr-subscribe.htm" title="「11月2日」最高速度22.9M/S，2025年Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Clash节点/Singbox节点每天更新免费机场订阅链接">「11月2日」最高速度22.9M/S，2025年Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Clash节点/Singbox节点每天更新免费机场订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-10-24-free-shadowrocket-node.htm" title="「10月24日」最高速度19.3M/S，2025年SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点每天更新免费机场订阅链接">「10月24日」最高速度19.3M/S，2025年SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-15.htm" title="「11月15日」最高速度18.1M/S，2026年Clash节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点每天更新免费机场订阅链接">「11月15日」最高速度18.1M/S，2026年Clash节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-11.htm" title="「10月11日」最高速度20.5M/S，2025年Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点每天更新免费机场订阅链接">「10月11日」最高速度20.5M/S，2025年Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-10-node-share.htm" title="「10月10日」最高速度20.2M/S，2025年Clash节点/Trojan节点/Singbox节点/V2ray节点/SSR节点/Shadowrocket节点每天更新免费机场订阅链接">「10月10日」最高速度20.2M/S，2025年Clash节点/Trojan节点/Singbox节点/V2ray节点/SSR节点/Shadowrocket节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-10-13.htm" title="「10月13日」最高速度19.7M/S，2025年Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/Clash节点/V2ray节点每天更新免费机场订阅链接">「10月13日」最高速度19.7M/S，2025年Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/Clash节点/V2ray节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-25.htm" title="「11月25日」最高速度20.8M/S，2026年Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点每天更新免费机场订阅链接">「11月25日」最高速度20.8M/S，2026年Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点每天更新免费机场订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-31.htm" title="「10月31日」最高速度18M/S，2025年Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅链接">「10月31日」最高速度18M/S，2025年Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点每天更新免费机场订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -396,7 +397,7 @@ sudo apt upgrade
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
